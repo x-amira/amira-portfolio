@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 780" role="img" aria-label="Mobile screenshot placeholder">
+<rect width="390" height="780" fill="#641D32"/>
+<rect x="28" y="64" width="70" height="10" rx="5" fill="#F7F3EB" opacity=".5"/>
+<rect x="300" y="60" width="62" height="18" rx="9" fill="#E6D8C7"/>
+<rect x="28" y="120" width="334" height="230" rx="16" fill="#F7F3EB" opacity=".09"/>
+<circle cx="260" cy="235" r="62" fill="none" stroke="#F7F3EB" stroke-opacity=".3"/>
+<text x="195" y="440" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="30" fill="#F7F3EB">Your screenshot here</text>
+<text x="195" y="472" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="12" letter-spacing="1.5" fill="#F7F3EB" opacity=".7">skillswap-mobile.jpg · 780 × 1560 PX</text>
+<rect x="28" y="520" width="334" height="56" rx="12" fill="#F7F3EB" opacity=".09"/>
+<rect x="28" y="592" width="334" height="56" rx="12" fill="#F7F3EB" opacity=".09"/>
+<rect x="28" y="664" width="334" height="56" rx="12" fill="#F7F3EB" opacity=".09"/>
+</svg>
